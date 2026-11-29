@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-29T00:09:59.029444",
+    "last_updated": "2026-11-29T07:16:57.865745",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 7.1
+        "value": 13.0
       }
     },
     "signal_summary": {
@@ -156,7 +156,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-11-16",
-    "age_days": 12,
+    "age_days": 13,
     "total_months": 13,
     "history_confidence": "high"
   },
@@ -169,10 +169,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 20.59,
-      "atl": 13.48,
-      "tsb": 7.11,
-      "ramp_rate": -2.0,
+      "ctl": 19.12,
+      "atl": 6.1,
+      "tsb": 13.02,
+      "ramp_rate": -3.47,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -487,7 +487,7 @@
     "p_max": null,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-29T00:09:59.028448",
+    "calculation_timestamp": "2026-11-29T07:16:57.864999",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
