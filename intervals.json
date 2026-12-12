@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:21:39.696895",
+  "generated_at": "2026-12-12T18:40:00.125293",
   "version": "3.112",
   "script_hash": "f6d3f912d372",
   "scan_hours": 72,
@@ -254,6 +254,34 @@
           "max_hr": 155,
           "avg_cadence": 80.0,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i221680287",
+      "date": "2026-12-12",
+      "type": "Run",
+      "name": "Easy run",
+      "interval_summary": [
+        "1x 1h12m 6:00"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "4359s@156bpm79rpm",
+          "duration_secs": 4359,
+          "avg_hr": 156,
+          "max_hr": 168,
+          "avg_cadence": 78.872765,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4,
+          "avg_hr": 158,
+          "max_hr": 158,
+          "avg_cadence": 78.0,
+          "zone": 2
         }
       ]
     }
