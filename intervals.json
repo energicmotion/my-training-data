@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:57:02.553560",
+  "generated_at": "2026-12-16T03:25:53.588995",
   "version": "3.112",
   "script_hash": "f6d3f912d372",
   "scan_hours": 72,
@@ -152,6 +152,54 @@
           "max_hr": 158,
           "avg_cadence": 78.0,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i223157555",
+      "date": "2026-12-15",
+      "type": "Run",
+      "name": "Threshold run",
+      "interval_summary": [
+        "1x 15m32s 6:13",
+        "1x 15m46s 4:30",
+        "1x 13m51s 6:36"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "932s@137bpm78rpm",
+          "duration_secs": 932,
+          "avg_hr": 137,
+          "max_hr": 144,
+          "avg_cadence": 77.78781,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "946s@172bpm79rpm",
+          "duration_secs": 946,
+          "avg_hr": 172,
+          "max_hr": 183,
+          "avg_cadence": 78.69133,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "831s@144bpm77rpm",
+          "duration_secs": 831,
+          "avg_hr": 144,
+          "max_hr": 180,
+          "avg_cadence": 77.160355,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3,
+          "avg_hr": 143,
+          "max_hr": 144,
+          "avg_cadence": 77.0,
+          "zone": 1
         }
       ]
     }
